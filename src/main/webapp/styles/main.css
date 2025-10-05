@@ -1,0 +1,77 @@
+/* Reset và cấu hình cơ bản */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    font-size: 90%;
+    margin: 2em auto;
+    width: 420px;
+    background: linear-gradient(to bottom right, #ffe6f0, #fff0f5);
+    color: #66001a;
+    border: 2px solid #ff4d6d;
+    border-radius: 12px;
+    padding: 2em;
+    box-shadow: 0 4px 12px rgba(255, 77, 109, 0.3);
+}
+
+/* Tiêu đề */
+h1 {
+    font-size: 150%;
+    color: #d6336c;
+    margin-bottom: .6em;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+h2 {
+    font-size: 125%;
+    color: #e63946;
+    margin-bottom: .5em;
+    border-bottom: 2px solid #ff4d6d;
+    padding-bottom: .2em;
+}
+
+/* Nhãn và input */
+label {
+    float: left;
+    width: 7em;
+    margin-bottom: 0.6em;
+    font-weight: bold;
+    color: #b0003a;
+}
+
+input[type="text"], input[type="email"] {
+    width: 15em;
+    margin-left: 0.5em;
+    margin-bottom: 0.6em;
+    padding: 0.4em;
+    border: 2px solid #ff4d6d;
+    border-radius: 6px;
+    outline: none;
+    transition: all 0.3s ease;
+    background-color: #fffafc;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus {
+    border-color: #e63946;
+    box-shadow: 0 0 8px rgba(230, 57, 70, 0.4);
+}
+
+/* Span thông báo */
+span {
+    margin-left: 0.5em;
+    margin-bottom: 0.5em;
+    color: #cc0033;
+    font-size: 90%;
+}
+
+/* Các class bổ trợ */
+.pad_top {
+    padding-top: 0.3em;
+}
+.margin_left {
+    margin-left: 0.5em;
+}
+
+br {
+    clear: both;
+}
